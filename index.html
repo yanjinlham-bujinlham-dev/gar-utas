@@ -1,0 +1,82 @@
+<html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechPhone | Гар утасны ертөнц</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { background-color: #0b0e14; color: white; }
+
+        nav { 
+            background: rgba(11, 14, 20, 0.95); 
+            padding: 20px 10%; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center;
+            border-bottom: 1px solid #333;
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { font-size: 24px; font-weight: bold; color: #00df9a; }
+        .nav-links a { text-decoration: none; color: #ccc; margin-left: 30px; transition: 0.3s; }
+        .nav-links a:hover { color: #00df9a; }
+
+        .hero {
+            height: 70vh;
+            background: linear-gradient(to right, rgba(0,0,0,0.8), rgba(0,0,0,0.2)), 
+                        url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=2000&auto=format&fit=crop');
+            background-size: cover; background-position: center;
+            display: flex; flex-direction: column; justify-content: center; padding: 0 10%;
+        }
+        .hero h1 { font-size: 50px; margin-bottom: 10px; }
+        .hero p { font-size: 20px; color: #aaa; margin-bottom: 30px; max-width: 600px; }
+        .btn { padding: 12px 30px; background: #00df9a; color: #000; text-decoration: none; border-radius: 5px; font-weight: bold; }
+
+        .trending { padding: 80px 10%; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 40px; }
+        .card { background: #1f2937; padding: 20px; border-radius: 15px; text-align: center; }
+        .card img { width: 100%; border-radius: 10px; margin-bottom: 15px; }
+        .card h3 { margin-bottom: 10px; }
+        .price { color: #00df9a; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">TECHPHONE</div>
+        <div class="nav-links">
+            <a href="index.html">Нүүр</a>
+            <a href="models.html">Загварууд</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Дараагийн үеийн ухаалаг хэрэглээ</h1>
+        <p>Хамгийн сүүлийн үеийн гар утасны шүүмж, үнэ болон техникийн үзүүлэлтүүдийг нэг дороос.</p>
+        <a href="models.html" class="btn">Шинэ загварууд үзэх</a>
+    </header>
+
+    <section class="trending">
+        <h2>Оны онцлох загварууд</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1678911820864-e2c567c655d7?q=80&w=500" alt="iPhone">
+                <h3>iPhone 15 Pro</h3>
+                <p>Титан корпус, A17 Pro чип.</p>
+                <p class="price">4,500,000₮</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?q=80&w=500" alt="Samsung">
+                <h3>Samsung S24 Ultra</h3>
+                <p>AI боломжууд, 200MP камер.</p>
+                <p class="price">4,200,000₮</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1544244015-0cd4b3ff8f9d?q=80&w=500" alt="iPad">
+                <h3>Google Pixel 8</h3>
+                <p>Хамгийн ухаалаг Android туршлага.</p>
+                <p class="price">2,800,000₮</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
